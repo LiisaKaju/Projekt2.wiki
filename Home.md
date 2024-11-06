@@ -4,20 +4,20 @@ Grupiliikmed ja tegevused rühma kaupa:
 
 ### TAK-22
 
- - Henry Kalvi Kaalma - Juhendaja
+ - Henry Kalvi Kaalma - Pea Juhendaja
 
 ### TAK-23
  
- - Jürgen Vander - 
+ - Jürgen Vander - Juhendaja
 
- - Kristofer Mere - 
+ - Kristofer Mere - Juhendaja
 
 ### TA-24
 
- - Sörel Haller - 
+ - Sörel Haller - Disain, kood
 
- - Liisa Kaju - 
+ - Liisa Kaju - Disain, kood
 
 ### TAK-24
 
- - Marius Kendra - 
+ - Marius Kendra - Disain, kood
