@@ -1,11 +1,23 @@
 Grupp E
 
-Grupiliikmed:
+Grupiliikmed ja tegevused rühma kaupa:
 
-Henry Kalvi Kaalma TAK-
-Kristofer Mere TAK-
-Jürgen Vander TAK-
-Sörel Haller TA-24
-Liisa Kaju TA-24
-Marius Kendra TAK-24
+### TAK-22
 
+ - Henry Kalvi Kaalma - Juhendaja
+
+### TAK-23
+ 
+ - Jürgen Vander - 
+
+ - Kristofer Mere - 
+
+### TA-24
+
+ - Sörel Haller - 
+
+ - Liisa Kaju - 
+
+### TAK-24
+
+ - Marius Kendra - 
