@@ -60,7 +60,7 @@ Grupiliikmed ja tegevused rühma kaupa:
 
  - Liisa Kaju - Sobis olla  ühe branchi tegija ning arutada kodulehe välimust ja teha figmat.
 
- - Marius Kendra -
+ - Marius Kendra - Minu jaoks oli töö huvitav, seega mulle sobis.
 
 ## Üks pehme oskus, mida õppisin ja endas arendasin?
 
@@ -74,7 +74,7 @@ Grupiliikmed ja tegevused rühma kaupa:
 
  - Liisa Kaju -  Arendasin tiimitöö oskust ning loomingulisust kodulehe kujundamisel.
 
- - Marius Kendra -
+ - Marius Kendra - Arendasin tiimitöö oskusi.
 
 ## Üks tehniline oskus, mida õppisin ja endas arendasin?
 
@@ -88,4 +88,4 @@ Grupiliikmed ja tegevused rühma kaupa:
 
  - Liisa Kaju -  Giti branchimine ja pullimine, html ja css koodi kirjutamine. 
 
- - Marius Kendra -
+ - Marius Kendra - Figmas diasini loomine.
