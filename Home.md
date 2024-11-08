@@ -31,6 +31,28 @@ Grupiliikmed ja tegevused rühma kaupa:
 - GitHub, Figma, VsCode, Google, Slack
 
 ### Päev 1
--Bändi valimine
--Figma tegemine
--Koodiga alustamine
+- Bändi valimine
+- Figma tegemine
+- Koodiga alustamine
+
+### Päev 2
+- Koodi kirjutamine
+- Figma tegemine
+
+### Päev 3
+- Koodi lõpetamine
+- Ülevaade
+
+### Ülevaade, kes mida tegi, mida õppis uut.
+
+ - Henry Kalvi Kaalma - 
+ 
+ - Jürgen Vander - 
+
+ - Kristofer Mere - 
+
+ - Sörel Haller - 
+
+ - Liisa Kaju - 
+
+ - Marius Kendra -
