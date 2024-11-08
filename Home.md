@@ -52,7 +52,7 @@ Grupiliikmed ja tegevused rühma kaupa:
 
  - Henry Kalvi Kaalma - Oleksin tahtnud muidugi rohkem koodida, kuid äge oli ka teisi õpetada ja abistada. 
  
- - Jürgen Vander - 
+ - Jürgen Vander - Mulle tundus, et projekt oleks võinud olla pikkem ja mahukam.
 
  - Kristofer Mere - 
 
@@ -66,7 +66,7 @@ Grupiliikmed ja tegevused rühma kaupa:
 
  - Henry Kalvi Kaalma - Õppisin ja arendasin enda tiimijuhi oskuseid.
  
- - Jürgen Vander - 
+ - Jürgen Vander - Kuidas paremini tiimitööd teha.
 
  - Kristofer Mere - 
 
@@ -80,7 +80,7 @@ Grupiliikmed ja tegevused rühma kaupa:
 
  - Henry Kalvi Kaalma - Kuidas tegeleda GitHubis workflowga.
  
- - Jürgen Vander - 
+ - Jürgen Vander - Github wiki ülesehitus
 
  - Kristofer Mere - 
 
