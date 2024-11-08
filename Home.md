@@ -58,7 +58,7 @@ Grupiliikmed ja tegevused rühma kaupa:
 
  - Sörel Haller - Ei, olin rahul koodi kirjutamisega.
 
- - Liisa Kaju - 
+ - Liisa Kaju - Sobis olla  ühe branchi tegija ning arutada kodulehe välimust ja teha figmat.
 
  - Marius Kendra -
 
@@ -72,7 +72,7 @@ Grupiliikmed ja tegevused rühma kaupa:
 
  - Sörel Haller - Õppisin leidma erinevaid lahendusi, kui kood ei töötanud. Arendasin kannatlikkust.
 
- - Liisa Kaju - 
+ - Liisa Kaju -  Arendasin tiimitöö oskust ning loomingulisust kodulehe kujundamisel.
 
  - Marius Kendra -
 
@@ -86,6 +86,6 @@ Grupiliikmed ja tegevused rühma kaupa:
 
  - Sörel Haller - Õppisin Figmas veebilehti paremini disainima.
 
- - Liisa Kaju -  
+ - Liisa Kaju -  Giti branchimine ja pullimine, html ja css koodi kirjutamine. 
 
  - Marius Kendra -
