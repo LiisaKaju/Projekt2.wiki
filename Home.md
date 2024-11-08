@@ -54,7 +54,7 @@ Grupiliikmed ja tegevused rühma kaupa:
  
  - Jürgen Vander - Mulle tundus, et projekt oleks võinud olla pikkem ja mahukam.
 
- - Kristofer Mere - 
+ - Kristofer Mere - Ei, mulle sobis teiste juhendamine.
 
  - Sörel Haller - Ei, olin rahul koodi kirjutamisega.
 
@@ -68,7 +68,7 @@ Grupiliikmed ja tegevused rühma kaupa:
  
  - Jürgen Vander - Kuidas paremini tiimitööd teha.
 
- - Kristofer Mere - 
+ - Kristofer Mere - Kuidas teisi aidata ja õpetada.
 
  - Sörel Haller - Õppisin leidma erinevaid lahendusi, kui kood ei töötanud. Arendasin kannatlikkust.
 
@@ -80,9 +80,9 @@ Grupiliikmed ja tegevused rühma kaupa:
 
  - Henry Kalvi Kaalma - Kuidas tegeleda GitHubis workflowga.
  
- - Jürgen Vander - Github wiki ülesehitus
+ - Jürgen Vander - Github wiki ülesehitus.
 
- - Kristofer Mere - 
+ - Kristofer Mere - Github wiki kasutamist.
 
  - Sörel Haller - Õppisin Figmas veebilehti paremini disainima.
 
