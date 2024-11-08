@@ -86,6 +86,6 @@ Grupiliikmed ja tegevused rühma kaupa:
 
  - Sörel Haller - 
 
- - Liisa Kaju - õppisin figmat ja githubi paremini käsitlema, wikit tegin, koodi kirjutasin- members osa. Õppisin AI-d kasutama rohkem. 
+ - Liisa Kaju -  
 
  - Marius Kendra -
