@@ -48,7 +48,7 @@ Grupiliikmed ja tegevused rühma kaupa:
 - Ülevaade
 ![IMG20241108092248](https://github.com/user-attachments/assets/5551d5b0-e8bd-42d1-bb68-62c2ff06e210)
 
-### Kas oleksid tahtnud täita mingit muud ülesannet selles meeskonnas?
+## Kas oleksid tahtnud täita mingit muud ülesannet selles meeskonnas?
 
  - Henry Kalvi Kaalma - 
  
@@ -62,7 +62,7 @@ Grupiliikmed ja tegevused rühma kaupa:
 
  - Marius Kendra -
 
-### Üks pehme oskus, mida õppisin ja endas arendasin?
+## Üks pehme oskus, mida õppisin ja endas arendasin?
 
  - Henry Kalvi Kaalma - 
  
@@ -76,7 +76,7 @@ Grupiliikmed ja tegevused rühma kaupa:
 
  - Marius Kendra -
 
-### Üks tehniline oskus, mida õppisin ja endas arendasin?
+## Üks tehniline oskus, mida õppisin ja endas arendasin?
 
  - Henry Kalvi Kaalma - 
  
