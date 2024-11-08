@@ -64,7 +64,7 @@ Grupiliikmed ja tegevused rühma kaupa:
 
 ## Üks pehme oskus, mida õppisin ja endas arendasin?
 
- - Henry Kalvi Kaalma - Ei õppisin ja arendasin enda tiimijuhi oskuseid.
+ - Henry Kalvi Kaalma - Õppisin ja arendasin enda tiimijuhi oskuseid.
  
  - Jürgen Vander - 
 
