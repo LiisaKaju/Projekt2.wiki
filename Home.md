@@ -56,7 +56,7 @@ Grupiliikmed ja tegevused rühma kaupa:
 
  - Kristofer Mere - 
 
- - Sörel Haller - 
+ - Sörel Haller - Ei, olin rahul koodi kirjutamisega.
 
  - Liisa Kaju - 
 
@@ -70,7 +70,7 @@ Grupiliikmed ja tegevused rühma kaupa:
 
  - Kristofer Mere - 
 
- - Sörel Haller - 
+ - Sörel Haller - Õppisin leidma erinevaid lahendusi, kui kood ei töötanud. Arendasin kannatlikkust.
 
  - Liisa Kaju - 
 
@@ -84,7 +84,7 @@ Grupiliikmed ja tegevused rühma kaupa:
 
  - Kristofer Mere - 
 
- - Sörel Haller - 
+ - Sörel Haller - Õppisin Figmas veebilehti paremini disainima.
 
  - Liisa Kaju -  
 
