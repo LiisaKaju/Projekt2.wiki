@@ -35,13 +35,19 @@ Grupiliikmed ja tegevused rühma kaupa:
 - Figma tegemine
 - Koodiga alustamine
 
+![IMG20241106145809](https://github.com/user-attachments/assets/a70864b2-87a6-48c4-951c-d72827dc16dc)
+
 ### Päev 2
 - Koodi kirjutamine
 - Figma tegemine
 
+![IMG20241107085737](https://github.com/user-attachments/assets/ec9bb112-913c-4145-8455-dc64c8c79366)
+
 ### Päev 3
 - Koodi lõpetamine
 - Ülevaade
+![IMG20241108092248](https://github.com/user-attachments/assets/5551d5b0-e8bd-42d1-bb68-62c2ff06e210)
+
 
 ### Ülevaade, kes mida tegi, mida õppis uut.
 
