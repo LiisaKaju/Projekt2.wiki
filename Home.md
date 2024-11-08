@@ -50,7 +50,7 @@ Grupiliikmed ja tegevused rühma kaupa:
 
 ## Kas oleksid tahtnud täita mingit muud ülesannet selles meeskonnas?
 
- - Henry Kalvi Kaalma - 
+ - Henry Kalvi Kaalma - Oleksin tahtnud muidugi rohkem koodida, kuid äge oli ka teisi õpetada ja abistada. 
  
  - Jürgen Vander - 
 
@@ -64,7 +64,7 @@ Grupiliikmed ja tegevused rühma kaupa:
 
 ## Üks pehme oskus, mida õppisin ja endas arendasin?
 
- - Henry Kalvi Kaalma - 
+ - Henry Kalvi Kaalma - Ei õppisin ja arendasin enda tiimijuhi oskuseid.
  
  - Jürgen Vander - 
 
@@ -78,7 +78,7 @@ Grupiliikmed ja tegevused rühma kaupa:
 
 ## Üks tehniline oskus, mida õppisin ja endas arendasin?
 
- - Henry Kalvi Kaalma - 
+ - Henry Kalvi Kaalma - Kuidas tegeleda GitHubis workflowga.
  
  - Jürgen Vander - 
 
